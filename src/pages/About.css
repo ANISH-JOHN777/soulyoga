@@ -1,0 +1,315 @@
+.about-page {
+    padding-top: 80px;
+}
+
+/* Hero Section */
+.about-hero {
+    background: linear-gradient(135deg, var(--sandalwood), var(--deep-sandalwood));
+    padding: var(--space-2xl) 0;
+    text-align: center;
+    color: var(--warm-white);
+}
+
+.page-title {
+    color: var(--warm-white);
+    margin-bottom: var(--space-md);
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: var(--light-sandalwood);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+/* Nancy's Story */
+.nancy-story {
+    background: var(--warm-white);
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-xl);
+    align-items: center;
+}
+
+.story-image {
+    position: relative;
+}
+
+.story-image .image-placeholder {
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--soft-terracotta), var(--muted-clay));
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-medium);
+    position: relative;
+    z-index: 2;
+}
+
+.image-accent {
+    position: absolute;
+    top: 20px;
+    left: -20px;
+    right: 20px;
+    bottom: -20px;
+    background: var(--light-sandalwood);
+    border-radius: var(--radius-lg);
+    z-index: 1;
+}
+
+.story-content h2 {
+    color: var(--deep-earth);
+    margin-bottom: var(--space-lg);
+    font-size: 2.5rem;
+}
+
+.story-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+    color: var(--charcoal);
+}
+
+/* Certifications Section */
+.certifications-section {
+    background: var(--soft-cream);
+}
+
+.cert-card {
+    text-align: center;
+    padding: var(--space-xl);
+    transition: var(--transition-smooth);
+    border: 2px solid transparent;
+}
+
+.cert-card:hover {
+    border-color: var(--sandalwood);
+    transform: translateY(-8px);
+}
+
+.cert-icon {
+    margin-bottom: var(--space-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--sandalwood);
+    animation: float 4s ease-in-out infinite;
+}
+
+.cert-card h3 {
+    color: var(--deep-earth);
+    margin-bottom: var(--space-sm);
+    font-size: 1.5rem;
+}
+
+.cert-card p {
+    color: var(--charcoal);
+    margin-bottom: var(--space-md);
+    font-size: 1rem;
+}
+
+.cert-org {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: var(--light-sandalwood);
+    color: var(--deep-sandalwood);
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Why Nancy Section */
+.why-nancy-section {
+    background: var(--warm-white);
+}
+
+.why-card {
+    text-align: center;
+    padding: var(--space-lg);
+    transition: var(--transition-smooth);
+}
+
+.why-icon {
+    margin-bottom: var(--space-md);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--sandalwood);
+    animation: float 3s ease-in-out infinite;
+}
+
+.why-card:nth-child(2) .why-icon {
+    animation-delay: 0.3s;
+}
+
+.why-card:nth-child(3) .why-icon {
+    animation-delay: 0.6s;
+}
+
+.why-card:nth-child(4) .why-icon {
+    animation-delay: 0.9s;
+}
+
+.why-card:nth-child(5) .why-icon {
+    animation-delay: 1.2s;
+}
+
+.why-card:nth-child(6) .why-icon {
+    animation-delay: 1.5s;
+}
+
+.why-card h3 {
+    color: var(--deep-earth);
+    margin-bottom: var(--space-sm);
+    font-size: 1.3rem;
+}
+
+.why-card p {
+    color: var(--charcoal);
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Philosophy Section */
+.philosophy-section {
+    background: var(--soft-cream);
+}
+
+.philosophy-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.philosophy-quote {
+    text-align: center;
+    margin: var(--space-xl) 0;
+    padding: var(--space-xl);
+    background: var(--warm-white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+    border-left: 4px solid var(--sandalwood);
+}
+
+.philosophy-quote blockquote {
+    font-family: var(--font-primary);
+    font-size: 1.8rem;
+    font-style: italic;
+    color: var(--deep-earth);
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+}
+
+.philosophy-quote cite {
+    font-family: var(--font-secondary);
+    font-size: 1rem;
+    color: var(--sandalwood);
+    font-style: normal;
+    font-weight: 600;
+}
+
+.philosophy-text {
+    margin-top: var(--space-xl);
+}
+
+.philosophy-text p {
+    font-size: 1.15rem;
+    line-height: 1.9;
+    margin-bottom: var(--space-md);
+    color: var(--charcoal);
+}
+
+/* CTA Section */
+.about-cta {
+    background: linear-gradient(135deg, var(--deep-sandalwood), var(--deep-earth));
+    padding: var(--space-2xl) 0;
+}
+
+.cta-box {
+    text-align: center;
+    color: var(--warm-white);
+}
+
+.cta-box h2 {
+    color: var(--warm-white);
+    margin-bottom: var(--space-md);
+    font-size: 2.5rem;
+}
+
+.cta-box p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-xl);
+}
+
+.cta-buttons {
+    display: flex;
+    gap: var(--space-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-buttons .btn-primary {
+    background: var(--warm-white);
+    color: var(--deep-sandalwood);
+}
+
+.cta-buttons .btn-primary:hover {
+    background: var(--soft-cream);
+}
+
+.cta-buttons .btn-secondary {
+    border-color: var(--warm-white);
+    color: var(--warm-white);
+}
+
+.cta-buttons .btn-secondary:hover {
+    background: var(--warm-white);
+    color: var(--deep-sandalwood);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .story-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+    }
+
+    .story-image {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .philosophy-quote blockquote {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-page {
+        padding-top: 70px;
+    }
+
+    .about-hero {
+        padding: var(--space-xl) 0;
+    }
+
+    .cert-card {
+        padding: var(--space-lg);
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-buttons .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+}
